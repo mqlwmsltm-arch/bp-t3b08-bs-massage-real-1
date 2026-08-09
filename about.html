@@ -1,104 +1,102 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="bpaas-design-system" content="brutalist-avantgarde">
-    <meta name="bpaas-design-theme" content="kr-raw-concrete">
-    <meta name="description" content="발산 마사지 상세 정보 – 20년 경력 전문 관리사, 과학적 케어 시스템, 정확한 가격과 운영 시간. 발산역 1번 출구 도보 3분. 전화 010-6279-0862">
-    <meta name="keywords" content="발산 마사지 정보, 발산 내돈내산, 발산역 마사지, 발산 스웨디시, 발산 건마, 발산 1인샵, 마사지 가격, 마사지 예약">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://balsan-care-guide.program-school.online/about.html">
-    <meta property="og:title" content="발산 마사지 내돈내산 | 상세 정보 | 전문 관리사 20년">
-    <meta property="og:description" content="발산 마사지 상세 정보 – 20년 경력 전문 관리사, 과학적 케어 시스템, 정확한 가격과 운영 시간. 발산역 1번 출구 도보 3분. 전화 010-6279-0862">
-    <title>발산 마사지 내돈내산 | 상세 정보 | 전문 관리사 20년</title>
-    <style>
-        /* ===== RESET & BASE ===== */
-        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-        html { font-size: 16px; scroll-behavior: smooth; }
-        body { font-family: 'Courier New', 'Nanum Gothic', 'Malgun Gothic', monospace; background: #1a1a1a; color: #e0e0e0; line-height: 1.6; min-height: 100vh; }
-        img { max-width: 100%; height: auto; display: block; }
-        a { color: #ff6b35; text-decoration: none; border-bottom: 2px solid transparent; transition: border-color 0.2s; }
-        a:hover { border-bottom-color: #ff6b35; }
-        ul { list-style: none; }
-        /* ===== TYPOGRAPHY ===== */
-        h1, h2, h3, h4 { font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
-        h1 { font-size: 2.5rem; line-height: 1.1; margin-bottom: 1rem; color: #ff6b35; text-shadow: 3px 3px 0 #000; }
-        h2 { font-size: 1.8rem; margin-bottom: 0.75rem; border-left: 6px solid #ff6b35; padding-left: 0.75rem; color: #f0f0f0; }
-        h3 { font-size: 1.3rem; margin-bottom: 0.5rem; color: #ff6b35; }
-        h4 { font-size: 1.1rem; margin-bottom: 0.4rem; color: #d0d0d0; }
-        p, li, .text-body { font-size: 1rem; margin-bottom: 0.75rem; color: #c0c0c0; }
-        /* ===== SPACING SYSTEM ===== */
-        :root { --space-xs: 0.25rem; --space-sm: 0.5rem; --space-md: 1rem; --space-lg: 2rem; --space-xl: 4rem; --container-max: 1200px; --border-thick: 4px; }
-        /* ===== LAYOUT ===== */
-        .container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-lg); }
-        .section { padding: var(--space-xl) 0; border-bottom: 2px solid #333; }
-        .section:last-child { border-bottom: none; }
-        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-lg); }
-        .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--space-lg); }
-        /* ===== HEADER & NAV ===== */
-        .site-header { background: #111; border-bottom: var(--border-thick) solid #ff6b35; padding: var(--space-md) 0; position: sticky; top: 0; z-index: 100; }
-        .header-inner { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-size: 1.5rem; font-weight: 700; color: #ff6b35; text-transform: uppercase; letter-spacing: 0.1em; }
-        .logo a { color: #ff6b35; border: none; }
-        .nav-list { display: flex; gap: var(--space-lg); }
-        .nav-list a { color: #e0e0e0; font-weight: 600; text-transform: uppercase; font-size: 0.9rem; border: none; padding: var(--space-xs) 0; }
-        .nav-list a:hover { color: #ff6b35; }
-        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; background: none; border: none; padding: 5px; }
-        .hamburger span { width: 28px; height: 3px; background: #ff6b35; display: block; }
-        .tel-link { display: inline-block; background: #ff6b35; color: #1a1a1a; font-weight: 700; padding: var(--space-sm) var(--space-md); text-transform: uppercase; border: 2px solid #ff6b35; transition: background 0.2s, color 0.2s; }
-        .tel-link:hover { background: #1a1a1a; color: #ff6b35; border-color: #ff6b35; }
-        /* ===== CARDS ===== */
-        .card { background: #222; border: 2px solid #333; padding: var(--space-lg); margin-bottom: var(--space-lg); }
-        .card-brutal { border: var(--border-thick) solid #ff6b35; background: #1a1a1a; box-shadow: 8px 8px 0 #000; }
-        .card-highlight { border-left: 6px solid #ff6b35; }
-        /* ===== TABLE ===== */
-        .info-table { width: 100%; border-collapse: collapse; margin: var(--space-lg) 0; }
-        .info-table th, .info-table td { border: 1px solid #333; padding: var(--space-md); text-align: left; }
-        .info-table th { background: #111; color: #ff6b35; text-transform: uppercase; font-weight: 700; }
-        .info-table td { background: #222; }
-        /* ===== HERO ===== */
-        .hero { background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: var(--space-xl) 0; border-bottom: var(--border-thick) solid #ff6b35; }
-        .hero-content { max-width: 800px; }
-        .hero-sub { font-size: 1.2rem; color: #ff6b35; margin-bottom: var(--space-md); text-transform: uppercase; letter-spacing: 0.15em; }
-        /* ===== RESPONSIVE ===== */
-        @media (max-width: 768px) {
-            .grid-2, .grid-3 { grid-template-columns: 1fr; }
-            .nav-list { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #111; flex-direction: column; padding: var(--space-md); border-bottom: 2px solid #ff6b35; }
-            .nav-list.active { display: flex; }
-            .hamburger { display: flex; }
-            .header-inner { position: relative; }
-            h1 { font-size: 1.8rem; }
-            h2 { font-size: 1.4rem; }
-            .container { padding: 0 var(--space-md); }
-        }
-        /* ===== FOOTER ===== */
-        .site-footer { background: #111; border-top: var(--border-thick) solid #ff6b35; padding: var(--space-lg) 0; text-align: center; }
-        .site-footer p { font-size: 0.85rem; color: #888; }
-    </style>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="description" content="발산 마사지 상세 정보 – 20년 경력 전문 관리사, 과학적 케어 시스템, 정확한 가격과 운영 시간. 발산역 1번 출구 도보 3분.">
+ <meta name="keywords" content="발산 마사지 정보, 발산 내돈내산, 발산역 마사지, 발산 스웨디시, 발산 건마, 발산 1인샵, 마사지 가격, 마사지 예약">
+ <meta name="robots" content="index, follow">
+ <link rel="canonical" href="https://balsan-care-guide.program-school.online/about.html">
+ <meta property="og:title" content="발산 마사지 내돈내산 | 상세 정보 | 전문 관리사 20년">
+ <meta property="og:description" content="발산 마사지 상세 정보 – 20년 경력 전문 관리사, 과학적 케어 시스템, 정확한 가격과 운영 시간. 발산역 1번 출구 도보 3분.">
+ <title>발산 마사지 내돈내산 | 상세 정보 | 전문 관리사 20년</title>
+ <style>
+ /* ===== RESET & BASE ===== */
+ *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+ html { font-size: 16px; scroll-behavior: smooth; }
+ body { font-family: 'Courier New', 'Nanum Gothic', 'Malgun Gothic', monospace; background: #1a1a1a; color: #e0e0e0; line-height: 1.6; min-height: 100vh; }
+ img { max-width: 100%; height: auto; display: block; }
+ a { color: #ff6b35; text-decoration: none; border-bottom: 2px solid transparent; transition: border-color 0.2s; }
+ a:hover { border-bottom-color: #ff6b35; }
+ ul { list-style: none; }
+ /* ===== TYPOGRAPHY ===== */
+ h1, h2, h3, h4 { font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+ h1 { font-size: 2.5rem; line-height: 1.1; margin-bottom: 1rem; color: #ff6b35; text-shadow: 3px 3px 0 #000; }
+ h2 { font-size: 1.8rem; margin-bottom: 0.75rem; border-left: 6px solid #ff6b35; padding-left: 0.75rem; color: #f0f0f0; }
+ h3 { font-size: 1.3rem; margin-bottom: 0.5rem; color: #ff6b35; }
+ h4 { font-size: 1.1rem; margin-bottom: 0.4rem; color: #d0d0d0; }
+ p, li, .text-body { font-size: 1rem; margin-bottom: 0.75rem; color: #c0c0c0; }
+ /* ===== SPACING SYSTEM ===== */
+ :root { --space-xs: 0.25rem; --space-sm: 0.5rem; --space-md: 1rem; --space-lg: 2rem; --space-xl: 4rem; --container-max: 1200px; --border-thick: 4px; }
+ /* ===== LAYOUT ===== */
+ .container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-lg); }
+ .section { padding: var(--space-xl) 0; border-bottom: 2px solid #333; }
+ .section:last-child { border-bottom: none; }
+ .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-lg); }
+ .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--space-lg); }
+ /* ===== HEADER & NAV ===== */
+ .site-header { background: #111; border-bottom: var(--border-thick) solid #ff6b35; padding: var(--space-md) 0; position: sticky; top: 0; z-index: 100; }
+ .header-inner { display: flex; justify-content: space-between; align-items: center; }
+ .logo { font-size: 1.5rem; font-weight: 700; color: #ff6b35; text-transform: uppercase; letter-spacing: 0.1em; }
+ .logo a { color: #ff6b35; border: none; }
+ .nav-list { display: flex; gap: var(--space-lg); }
+ .nav-list a { color: #e0e0e0; font-weight: 600; text-transform: uppercase; font-size: 0.9rem; border: none; padding: var(--space-xs) 0; }
+ .nav-list a:hover { color: #ff6b35; }
+ .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; background: none; border: none; padding: 5px; }
+ .hamburger span { width: 28px; height: 3px; background: #ff6b35; display: block; }
+ .tel-link { display: inline-block; background: #ff6b35; color: #1a1a1a; font-weight: 700; padding: var(--space-sm) var(--space-md); text-transform: uppercase; border: 2px solid #ff6b35; transition: background 0.2s, color 0.2s; }
+ .tel-link:hover { background: #1a1a1a; color: #ff6b35; border-color: #ff6b35; }
+ /* ===== CARDS ===== */
+ .card { background: #222; border: 2px solid #333; padding: var(--space-lg); margin-bottom: var(--space-lg); }
+ .card-brutal { border: var(--border-thick) solid #ff6b35; background: #1a1a1a; box-shadow: 8px 8px 0 #000; }
+ .card-highlight { border-left: 6px solid #ff6b35; }
+ /* ===== TABLE ===== */
+ .info-table { width: 100%; border-collapse: collapse; margin: var(--space-lg) 0; }
+ .info-table th, .info-table td { border: 1px solid #333; padding: var(--space-md); text-align: left; }
+ .info-table th { background: #111; color: #ff6b35; text-transform: uppercase; font-weight: 700; }
+ .info-table td { background: #222; }
+ /* ===== HERO ===== */
+ .hero { background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); padding: var(--space-xl) 0; border-bottom: var(--border-thick) solid #ff6b35; }
+ .hero-content { max-width: 800px; }
+ .hero-sub { font-size: 1.2rem; color: #ff6b35; margin-bottom: var(--space-md); text-transform: uppercase; letter-spacing: 0.15em; }
+ /* ===== RESPONSIVE ===== */
+ @media (max-width: 768px) {
+ .grid-2, .grid-3 { grid-template-columns: 1fr; }
+ .nav-list { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #111; flex-direction: column; padding: var(--space-md); border-bottom: 2px solid #ff6b35; }
+ .nav-list.active { display: flex; }
+ .hamburger { display: flex; }
+ .header-inner { position: relative; }
+ h1 { font-size: 1.8rem; }
+ h2 { font-size: 1.4rem; }
+ .container { padding: 0 var(--space-md); }
+ }
+ /* ===== FOOTER ===== */
+ .site-footer { background: #111; border-top: var(--border-thick) solid #ff6b35; padding: var(--space-lg) 0; text-align: center; }
+ .site-footer p { font-size: 0.85rem; color: #888; }
+ </style>
   <meta property="og:url" content="https://balsan-care-guide.program-school.online/about.html">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
 </head>
 <body>
-    <header class="site-header">
-        <div class="container header-inner">
-            <div class="logo"><a href="/">발산 마사지</a></div>
-            <button class="hamburger" aria-label="메뉴 열기" onclick="this.nextElementSibling.classList.toggle('active')">
-                <span></span><span></span><span></span>
-            </button>
-            <nav>
-                <ul class="nav-list">
-                    <li><a href="/">홈</a></li>
-                    <li><a href="/info">정보</a></li>
-                    <li><a href="/review">후기</a></li>
-                    <li><a href="/price">가격</a></li>
-                    <li><a href="/contact">예약</a></li>
-                </ul>
-            </nav>
-            <a href="tel:010-6279-0862" class="tel-link">010-6279-0862</a>
-        </div>
-    </header>
+ <header class="site-header">
+ <div class="container header-inner">
+ <div class="logo"><a href="/">발산 마사지</a></div>
+ <button class="hamburger" aria-label="메뉴 열기" onclick="this.nextElementSibling.classList.toggle('active')">
+ 
+ </button>
+ <nav>
+ <ul class="nav-list">
+ <li><a href="/">홈</a></li>
+ <li><a href="/info">정보</a></li>
+ <li><a href="/review">후기</a></li>
+ <li><a href="/price">가격</a></li>
+ <li><a href="/contact">예약</a></li>
+ </ul>
+ </nav>
+ 
+ </div>
+ </header>
 
 <main>
 <section class="hero">
@@ -184,7 +182,7 @@
 <section class="container">
 <h2>문의</h2>
 <p>발산 지역 마사지 관련 문의는 아래 번호로 연락할 수 있습니다.</p>
-<a class="tel-link" href="tel:010-6279-0862">010-6279-0862</a>
+
 </section>
 </main>
 
